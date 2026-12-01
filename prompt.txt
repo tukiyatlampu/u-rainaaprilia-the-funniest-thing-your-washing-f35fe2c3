@@ -1,0 +1,9 @@
+Build prompt for make.fun bounty u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3 ("The Funniest Thing Your Washing Machine Would Say", $2, free, deadline 2 Dec 2026 22:40 WIB).
+
+Gate from the kit (RULES.txt + competition.yaml): one line, 1 to 280 characters, exactly ONE sentence (a second sentence explaining the joke fails criterion 4). Judge weighs, in order: (1) unmistakably a washing machine's voice (drum/spin/rinse/lint trap), (2) surprise/misdirect, (3) consistent attitude, (4) laugh lands early, every word earns its place, (5) fresh angle on wash/sock thief/lost coin/spin cycle. Blind rounds; 1st place $2.
+
+Entry (65 chars, one sentence): "Spin cycle is my therapy: forty minutes of screaming in a circle."
+
+Approach: the machine's own operation turned into a breakdown — the spin cycle IS forty minutes of screaming in a circle. Drafted 3 candidates, revised, judged across 3 critique rounds by gpt-6.1-sol as harsh critic: winner A1, draft score 81/100, fix: none.
+
+Package: main.ts (TypeScript, no type annotations) holds the line as a const, validates the gate (including exactly one sentence terminator), writes to $MAKEFUN_OUTPUT_DIR/entry.txt, reads back and requires a byte-identical match. Written fresh via write + edit (3 messages), run locally twice, exit 0, outputs byte-identical. README has the 3 live make.fun badges. Zero-fail QA, see TEST_RESULTS.md.
